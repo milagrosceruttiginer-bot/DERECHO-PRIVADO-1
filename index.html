@@ -45,6 +45,51 @@
   .chars-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:6px 0}
   .char-item{border:1px solid #1a1a1a;padding:5px 8px;background:#fff;font-size:11px}
   .char-item .ci{font-weight:bold;font-size:11px}
+ @media print {
+
+  body{
+    font-size:16px !important;
+    line-height:1.7;
+    padding:20px;
+  }
+
+  h1{
+    font-size:28px;
+  }
+
+  h2{
+    font-size:22px;
+  }
+
+  h3{
+    font-size:18px;
+  }
+
+  h4{
+    font-size:16px;
+  }
+
+  table{
+    font-size:14px;
+  }
+
+  .grid3,
+  .grid4{
+    grid-template-columns:1fr !important;
+  }
+
+  .grid2{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .box,
+  .box-dark,
+  .box-gray,
+  .box-accent{
+    padding:12px;
+  }
+
+}
 </style>
 </head>
 <body>
